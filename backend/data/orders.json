@@ -1,0 +1,20 @@
+[
+  {
+    "id": "3dc74a03-fc16-47b5-9005-9cc50e49123d",
+    "customerName": "adithya",
+    "address": "iare block 3 3009",
+    "phone": "9587136547",
+    "items": [
+      {
+        "foodId": "f5",
+        "name": "Masala Dosa",
+        "price": 99,
+        "quantity": 8,
+        "image": "/images/dosa.jpg"
+      }
+    ],
+    "total": 792,
+    "status": "Delivered",
+    "createdAt": "2026-12-28T04:56:16.105Z"
+  }
+]
