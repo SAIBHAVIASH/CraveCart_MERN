@@ -12,10 +12,9 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = "https://cravecart-mern.onrender.com/api";
+const API = "https://crave-cart-mern-ryt1-ruddy.vercel.app/api";
 
 const money = (n) => `₹${Number(n).toFixed(0)}`;
-
 
 const FRONTEND_URL = window.location.origin;
 
@@ -30,8 +29,6 @@ const getImageUrl = (image) => {
 
   return `${FRONTEND_URL}/${image.replace(/^\/+/, "")}`;
 };
-
-
 
 const blank = {
   name: "",
