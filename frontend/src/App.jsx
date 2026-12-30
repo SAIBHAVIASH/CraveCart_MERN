@@ -14,8 +14,6 @@ import "./style.css";
 
 const API = "https://crave-cart-mern-ryt1-ruddy.vercel.app/api";
 
-const money = (n) => `₹${Number(n).toFixed(0)}`;
-
 const FRONTEND_URL = window.location.origin;
 
 const DEFAULT_IMAGE = `${FRONTEND_URL}/images/food-placeholder.jpg`;
@@ -29,6 +27,8 @@ const getImageUrl = (image) => {
 
   return `${FRONTEND_URL}/${image.replace(/^\/+/, "")}`;
 };
+
+const money = (n) => `₹${Number(n).toFixed(0)}`;
 
 const blank = {
   name: "",
